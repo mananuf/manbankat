@@ -1,0 +1,27 @@
+# Render Blueprint — static site built from ./out
+services:
+  - type: web
+    name: manbankat
+    runtime: static
+    buildCommand: corepack enable && pnpm install --frozen-lockfile && pnpm build
+    staticPublishPath: out
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: X-Frame-Options
+        value: DENY
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+      # Next static export writes these metadata images without a file extension
+      - path: /icon
+        name: Content-Type
+        value: image/png
+      - path: /apple-icon
+        name: Content-Type
+        value: image/png
+      - path: /opengraph-image
+        name: Content-Type
+        value: image/png
