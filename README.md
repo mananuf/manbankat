@@ -24,5 +24,5 @@ Open `/cv` and click **Download PDF** (browser print → Save as PDF). The print
 stylesheet produces a clean A4 document.
 
 ## Deploy (Render)
-Static Site. Build command `corepack enable && pnpm install --frozen-lockfile && pnpm build`,
+Static Site. Build command `npx --yes pnpm@9.15.1 install --frozen-lockfile && npx --yes pnpm@9.15.1 build`,
 publish directory `out` (see `render.yaml`).

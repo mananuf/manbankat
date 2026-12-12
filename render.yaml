@@ -3,7 +3,7 @@ services:
   - type: web
     name: manbankat
     runtime: static
-    buildCommand: corepack enable && pnpm install --frozen-lockfile && pnpm build
+    buildCommand: npx --yes pnpm@9.15.1 install --frozen-lockfile && npx --yes pnpm@9.15.1 build
     staticPublishPath: out
     headers:
       - path: /*
