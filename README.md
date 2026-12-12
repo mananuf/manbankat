@@ -26,3 +26,8 @@ stylesheet produces a clean A4 document.
 ## Deploy (Render)
 Static Site. Build command `npx --yes pnpm@9.15.1 install --frozen-lockfile && npx --yes pnpm@9.15.1 build`,
 publish directory `out` (see `render.yaml`).
+
+## Social / favicon images
+`src/app/icon.png`, `apple-icon.png` and `opengraph-image.png` are static PNGs (static
+export + Render need real `.png` extensions to serve the correct content type). If you
+change your name, headline or avatar, regenerate the preview card.
