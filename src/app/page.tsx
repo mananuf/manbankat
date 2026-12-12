@@ -20,6 +20,7 @@ const personJsonLd = JSON.stringify({
   name: DATA.name,
   url: DATA.url,
   jobTitle: DATA.headline,
+  image: new URL(DATA.avatarUrl, DATA.url).toString(),
   email: `mailto:${DATA.contact.email}`,
   address: { "@type": "PostalAddress", addressLocality: "Jos", addressCountry: "NG" },
   alumniOf: DATA.education.map((e) => e.school),
